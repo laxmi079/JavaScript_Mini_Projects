@@ -1,6 +1,3 @@
-# JavaScript_Mini_Projects
-A collection of beginner-friendly JavaScript projects built using HTML, CSS, and Vanilla JavaScript to practice DOM manipulation, event handling, and problem-solving.
-
 # JavaScript Mini Projects
 
 This repository contains a collection of beginner-friendly JavaScript projects built to strengthen my understanding of HTML, CSS, and JavaScript fundamentals.
